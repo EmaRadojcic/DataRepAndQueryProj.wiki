@@ -48,7 +48,6 @@ To edit players the user must go to the read component and drop down the user de
 To delete players user must go to the read component and drop down the user details. On pressing the delete button, the db will delete the user.
 <br>
 ### Search
-<br>
 There is a search bar on top of the read component. As the user types, all the user names that contain the characters within the search bar are shown dynamically.
 <br>
 
