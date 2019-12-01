@@ -50,5 +50,6 @@ To delete players user must go to the read component and drop down the user deta
 ### Search
 <br>
 There is a search bar on top of the read component. As the user types, all the user names that contain the characters within the search bar are shown dynamically.<br>
-![](https://imgur.com/lWyzXmF)<br>
-![](https://i.imgur.com/91rbQ3g.jpg)
+![](https://https://i.imgur.com/lWyzXmF.jpg)
+
+![](https://https://i.imgur.com/91rbQ3g.jpg)
